@@ -1,0 +1,8 @@
+streamlit
+langchain>=0.2.0
+langchain-google-genai
+langchain-community
+python-dotenv
+faiss-cpu
+google-search-results
+nest-asyncio
